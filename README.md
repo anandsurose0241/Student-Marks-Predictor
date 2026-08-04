@@ -1,4 +1,10 @@
-# 🎓 Student Marks Predictor
+Future Improvements
+
+• GUI using Tkinter
+• Web App using Streamlit
+• Better Dataset
+• Random Forest Model
+• Feature Scaling# 🎓 Student Marks Predictor
 
 A Machine Learning project built using Python, Pandas, and Scikit-learn to predict student marks based on study habits.
 
